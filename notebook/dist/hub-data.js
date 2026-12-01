@@ -1,7 +1,7 @@
 window.HUB_DATA = {
   "siteTitle": "六边形的学习笔记",
   "description": "六种能力，连接专业学习、沟通表达、行动实践和身心生活。每一次理解与成长，都在这里留下记录。",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-01",
   "notes": [
     {
       "id": "career-ai",
@@ -25,6 +25,19 @@ window.HUB_DATA = {
         "数据分析",
         "SQL",
         "指标口径"
+      ]
+    },
+    {
+      "id": "data-douyin-behavior",
+      "title": "抖音用户浏览行为数据分析与挖掘（阅读笔记）",
+      "summary": "沿和鲸项目的五步流程，复盘周期时间特征、用户与作者分层、点赞预测和分析报告。",
+      "date": "2026-12-01",
+      "url": "./notes/douyin-behavior/",
+      "tags": [
+        "用户行为",
+        "特征工程",
+        "聚类",
+        "LightGBM"
       ]
     },
     {
@@ -100,6 +113,7 @@ window.HUB_DATA = {
         "问题拆解与决策案例"
       ],
       "noteIds": [
+        "data-douyin-behavior",
         "data-sky-rain-umbrella",
         "data-tableau",
         "data-sql",
